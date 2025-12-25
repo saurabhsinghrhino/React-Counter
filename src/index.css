@@ -1,0 +1,202 @@
+@import url("https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anton+SC&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: gilroy;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  user-select: none;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(120deg, #fbc2eb, #af75ee, #8fd3f4);
+  background-size: 300% 300%;
+}
+
+/* ================= HEADER ================= */
+
+.main-head {
+  background: linear-gradient(120deg, #ffffff, #ccefff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.4);
+  font-size: 125px;
+  font-family: "Imperial Script", cursive;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px 20px;
+  line-height: 1.1;
+}
+
+/* ================= CONTAINER ================= */
+
+.box-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  padding: 20px;
+}
+
+/* ================= BOX ================= */
+
+.box {
+  height: 350px;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  border-radius: 20px;
+  padding: 20px 0px;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25),
+    inset 0 1px 1px rgba(255, 255, 255, 0.4);
+}
+
+/* ================= NUMBER ================= */
+
+.box .num {
+  height: 60%;
+  width: 100%;
+  font-size: 100px;
+  text-align: center;
+  font-family: "Anton SC", sans-serif;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px 40px;
+  overflow: hidden;
+
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.6),
+    0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+/* ================= BUTTONS ================= */
+
+.btns {
+  height: 40%;
+  width: 100%;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.btns button {
+  font-size: 40px;
+  font-weight: bolder;
+  cursor: pointer;
+
+  padding: 10px 60px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2),
+    inset 0 1px 1px rgba(255, 255, 255, 0.4);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btns button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3),
+    inset 0 1px 1px rgba(255, 255, 255, 0.5);
+}
+
+/* ================= BUTTON COLORS ================= */
+
+.btns .one {
+  background: rgba(236, 160, 216, 0.953);
+}
+
+.btns .two {
+  background: rgba(0, 234, 255, 0.62);
+}
+
+.btns .three {
+  background: rgba(255, 90, 200, 0.35);
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .main-head {
+    font-size: 80px;
+  }
+
+  .box {
+    width: 300px;
+    height: 320px;
+  }
+
+  .box .num {
+    font-size: 80px;
+  }
+  .btns {
+    padding: 0 10px;
+  }
+
+  .btns button {
+    font-size: 24px;
+    padding: 10px 30px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .main-head {
+    font-size: 60px;
+  }
+
+  .box {
+    width: 400px;
+    height: 350px;
+  }
+
+  .box .num {
+    font-size: 60px;
+    padding: 10px;
+  }
+
+  .btns {
+    padding: 0 20px;
+  }
+
+  .btns button {
+    width: 100%;
+    font-size: 26px;
+    padding: 12px 0;
+  }
+}
+
+@media (max-width: 410px) {
+  .box {
+    width: 300px;
+    height: 300px;
+  }
+}
